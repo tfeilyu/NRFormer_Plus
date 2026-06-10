@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Experiment artefacts
+logs/
+wandb/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+
+# Data (download separately — see README)
+data/
+*.h5
+*.csv
+*.tsv
+*.parquet
+
+# W&B
+.wandb/
+wandb-debug*.log
+
+# Local environment
+.env
+.env.local

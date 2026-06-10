@@ -1,0 +1,7 @@
+torch>=2.0
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+PyYAML>=6.0
+tqdm>=4.65
+wandb>=0.15
