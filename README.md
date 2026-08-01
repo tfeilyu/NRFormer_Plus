@@ -121,8 +121,7 @@ it at a directory laid out as
 ```
 
 (See [`src/DataProcessing.py`](src/DataProcessing.py) for the exact filenames
-the loader expects.) Pre-processed splits will be released alongside the
-camera-ready version of the paper.
+the loader expects.)
 
 ## Training
 
