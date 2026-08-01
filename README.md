@@ -3,7 +3,7 @@
 **A Physics-Guided Spatio-Temporal Transformer for Nationwide Nuclear Radiation Forecasting.**
 
 This repository hosts the official PyTorch implementation of NRFormer+, the
-journal extension (IEEE TKDE, under review) of our KDD 2025 paper
+journal extension of our KDD 2025 paper
 [*NRFormer*](https://dl.acm.org/doi/abs/10.1145/3711896.3737252). NRFormer+ couples
 non-stationary temporal attention and density-adaptive spatial attention with a
 new physics-informed atmospheric diffusion module, and is trained on two
@@ -180,8 +180,7 @@ export WANDB_MODE=offline    # or 'disabled'
 
 ## Citation
 
-If you find this work useful, please cite the conference version (and once
-published, the TKDE extension):
+If you find this work useful, please cite the conference version:
 
 ```bibtex
 @inproceedings{lyu2025nrformer,
